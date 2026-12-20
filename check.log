@@ -1,0 +1,4 @@
+Translated Cartesian tests, high-pair margin, cone inclusion and outward-flux sign verified.
+First time window and short-distance Biot–Savart exponents verified.
+Local interpolation, pressure scale, critical iteration errors verified. Alpha = 4/25
+These are finite arithmetic checks, not a formal PDE proof.
